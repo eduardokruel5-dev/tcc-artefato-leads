@@ -1,0 +1,8 @@
+# Pastas que devem ser ignoradas
+venv/
+__pycache__/
+catboost_info/
+
+# Arquivos temporários comuns
+.DS_Store
+*.log
